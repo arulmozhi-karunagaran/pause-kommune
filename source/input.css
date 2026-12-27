@@ -40,3 +40,6 @@ html { scroll-behavior: smooth; }
 .no-scrollbar { scrollbar-width: none; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .logo-deyga { font-family: Georgia, 'Times New Roman', serif; letter-spacing: .04em; }
+
+@keyframes stamp { 0%, 100% { transform: rotate(12deg) scale(1); } 50% { transform: rotate(6deg) scale(1.06); } }
+.anim-stamp { animation: stamp 3s ease-in-out infinite; }
