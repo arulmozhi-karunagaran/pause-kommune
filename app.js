@@ -8,6 +8,9 @@ const events = [
   { name: 'Bonds Beyond Borders', type: 'Friendship Day special', date: '1 Aug', venue: 'Tirumathi Coffee Centre', text: 'Playful team games, shared laughter and new friendships.' },
   { name: 'Chai & Create', type: 'Creative pause', date: '2026', venue: 'Coimbatore', text: 'Warm chai, hands-on creating and easy conversations with new friends.' },
   { name: 'The Feminine Pause', type: 'Women\'s circle', date: '2026', venue: 'Coimbatore', text: 'A gentle space for women to rest, share and feel heard.' },
+  { name: 'Unlock the Power of Your Mind', type: 'Pauseverse Alchemy launch', date: '22 Nov 2026', venue: 'TNAU Botanical Garden', text: 'A women-only guided introduction to hypnotism, relaxation and self-awareness.' },
+  { name: 'Pause in Ethnic Elegance', type: 'Ethnic-wear pause', date: '2026', venue: 'Coimbatore', text: 'Dressed in ethnic best, we slowed down to celebrate culture, connection and ourselves.' },
+  { name: 'Giving Hypnotism', type: 'Hypnotism session', date: '2026', venue: 'Coimbatore', text: 'A guided, consent-first hypnotism experience to relax deeply and explore the mind.' },
   { name: 'Thiruvonam Therapy', type: 'Onam celebration', date: '23 Aug 2026', venue: 'WOCABO Cafe', text: 'A festive Onam gathering with our feelings-first approach.' },
 ];
 
@@ -18,7 +21,7 @@ const talks = [
   { name: 'Drug Awareness Sessions', where: 'Schools & colleges', date: '2026', text: 'Honest, judgement-free conversations with students on substance use and making safe choices.', img: 'p14' },
 ];
 
-const photos = ['p11','p01','p02','p09','p13','p05','p08','p16','p15','p03','p14','p20','p21','p07','p22','p23','p19','p24'];
+const photos = ['p11','p04','p01','p02','p09','p13','p05','p08','p16','p15','p03','p14','p20','p21','p07','p22','p23','p19','p24'];
 
 document.getElementById('eventList').innerHTML = events.map((e) => `
   <article class="card w-72 shrink-0 snap-start sm:w-80">
